@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.matiec/
+.openplc-core/
+logs/
+*.db
+*.db-wal
+*.db-shm
+scada/node_modules/
+scada/dist/
